@@ -1,0 +1,1 @@
+Run python scripts/admin_dashboard.py to generate this report.
